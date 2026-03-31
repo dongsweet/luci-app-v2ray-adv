@@ -1,0 +1,291 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-v2ray-adv\n"
+"POT-Creation-Date: 2026-03-31 15:30+0800\n"
+"PO-Revision-Date: 2026-03-31 15:30+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "V2Ray Advanced"
+msgstr "V2Ray 高级版"
+
+msgid "A LuCI interface for advanced V2Ray management."
+msgstr "用于高级 V2Ray 管理的 LuCI 界面。"
+
+msgid "Global Settings"
+msgstr "全局设置"
+
+msgid "Enabled"
+msgstr "启用"
+
+msgid "Log Level"
+msgstr "日志级别"
+
+msgid "Debug"
+msgstr "调试"
+
+msgid "Info"
+msgstr "信息"
+
+msgid "Warning"
+msgstr "警告"
+
+msgid "Error"
+msgstr "错误"
+
+msgid "None"
+msgstr "无"
+
+msgid "Access Log"
+msgstr "访问日志"
+
+msgid "Error Log"
+msgstr "错误日志"
+
+msgid "V2Ray Path"
+msgstr "V2Ray 路径"
+
+msgid "The absolute path to the V2Ray binary."
+msgstr "V2Ray 二进制文件的绝对路径。"
+
+msgid "Inbound Management"
+msgstr "入站管理"
+
+msgid "Configure V2Ray inbound services for local and external access."
+msgstr "配置 V2Ray 入站服务以支持本地和外部访问。"
+
+msgid "Inbound Services"
+msgstr "入站服务"
+
+msgid "Alias"
+msgstr "别名"
+
+msgid "Descriptive name for this inbound."
+msgstr "此入站的描述性名称。"
+
+msgid "Protocol"
+msgstr "协议"
+
+msgid "Listen Port"
+msgstr "监听端口"
+
+msgid "Listen Address"
+msgstr "监听地址"
+
+msgid "UUID/Password"
+msgstr "UUID/密码"
+
+msgid "VMess Security"
+msgstr "VMess 安全"
+
+msgid "Transparent Proxy"
+msgstr "透明代理"
+
+msgid "Configure transparent proxy firewall rules and IP bypass lists. The selected Dokodemo-door inbound determines which port iptables redirects traffic to."
+msgstr "配置透明代理防火墙规则和 IP 绕过列表。选择的 Dokodemo-door 入站决定了 iptables 将流量重定向到哪个端口。"
+
+msgid "Proxy Settings"
+msgstr "代理设置"
+
+msgid "No Dokodemo-door Inbound Found!"
+msgstr "未找到 Dokodemo-door 入站！"
+
+msgid "You need to create a Dokodemo-door inbound in "
+msgstr "您需要在 "
+
+msgid "Inbound Management"
+msgstr "入站管理"
+
+msgid " before transparent proxy can work."
+msgstr " 中创建 Dokodemo-door 入站才能使用透明代理。"
+
+msgid "Proxy Inbound"
+msgstr "代理入站"
+
+msgid "Select which Dokodemo-door inbound to use for transparent proxy firewall rules."
+msgstr "选择用于透明代理防火墙规则的 Dokodemo-door 入站。"
+
+msgid "-- Disabled (no transparent proxy) --"
+msgstr "-- 已禁用（无透明代理） --"
+
+msgid "Selected Inbound Details"
+msgstr "选定入站详情"
+
+msgid "No inbound selected. Transparent proxy firewall rules will not be created."
+msgstr "未选择入站。不会创建透明代理防火墙规则。"
+
+msgid "Selected inbound \"%s\" not found!"
+msgstr "选定的入站 \"%s\" 未找到！"
+
+msgid "Port: "
+msgstr "端口："
+
+msgid "TProxy: "
+msgstr "透明代理："
+
+msgid "Enabled: "
+msgstr "启用："
+
+msgid "Yes"
+msgstr "是"
+
+msgid "No"
+msgstr "否"
+
+msgid "⚠ This inbound is currently disabled. Firewall rules will not be created."
+msgstr "⚠ 此入站当前已禁用。不会创建防火墙规则。"
+
+msgid "Bypass China"
+msgstr "绕过中国"
+
+msgid "Bypass China IPs and domains automatically. Uses geoip:cn ipset and geosite:cn routing rules."
+msgstr "自动绕过中国 IP 和域名。使用 geoip:cn ipset 和 geosite:cn 路由规则。"
+
+msgid "Proxy Ports"
+msgstr "代理端口"
+
+msgid "Only forward traffic destined for these ports to the proxy. Example: <code>22-10000</code> or <code>80,443</code>. Leave empty to forward all ports."
+msgstr "只将 destined to 这些端口的流量转发到代理。例如：<code>22-10000</code> 或 <code>80,443</code>。留空以转发所有端口。"
+
+msgid "Direct Access IPs"
+msgstr "直接访问 IP"
+
+msgid "IP addresses or CIDRs that should bypass the proxy and connect directly. These are added to the \"pass\" ipset."
+msgstr "应该绕过代理并直接连接的 IP 地址或 CIDR。这些将被添加到 \"pass\" ipset。"
+
+msgid "Servers"
+msgstr "服务器"
+
+msgid "Routing Rules"
+msgstr "路由规则"
+
+msgid "Define rules to route traffic to specific servers. Rules are evaluated in order; unmatched traffic goes to the Default Outbound."
+msgstr "定义规则以将流量路由到特定服务器。规则按顺序评估；不匹配的流量转到默认出站。"
+
+msgid "Default Outbound"
+msgstr "默认出站"
+
+msgid "Default Outbound Server"
+msgstr "默认出站服务器"
+
+msgid "All traffic not matching any rule below will be sent to this server."
+msgstr "所有不匹配以下任何规则的流量都将发送到此服务器。"
+
+msgid "Direct (Bypass)"
+msgstr "直连（绕过）"
+
+msgid "Rules"
+msgstr "规则"
+
+msgid "Domain List"
+msgstr "域名列表"
+
+msgid "IP List"
+msgstr "IP 列表"
+
+msgid "Target Server"
+msgstr "目标服务器"
+
+msgid "Block"
+msgstr "阻止"
+
+msgid "Data Management"
+msgstr "数据管理"
+
+msgid "Config File"
+msgstr "配置文件"
+
+msgid "Log"
+msgstr "日志"
+
+msgid "V2Ray Logs"
+msgstr "V2Ray 日志"
+
+msgid "View the recent execution logs for the V2Ray service. Only the last 100 lines are shown for performance."
+msgstr "查看 V2Ray 服务的最近执行日志。出于性能考虑，只显示最后 100 行。"
+
+msgid "No error logs found."
+msgstr "未找到错误日志。"
+
+msgid "No access logs found."
+msgstr "未找到访问日志。"
+
+msgid "Dokodemo-door (Transparent Proxy)"
+msgstr "Dokodemo-door（透明代理）"
+
+msgid "VMess (Service)"
+msgstr "VMess（服务）"
+
+msgid "Shadowsocks"
+msgstr "Shadowsocks"
+
+msgid "SOCKS"
+msgstr "SOCKS"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Auto"
+msgstr "自动"
+
+msgid "AES-128-GCM"
+msgstr "AES-128-GCM"
+
+msgid "Chacha20-Poly1305"
+msgstr "Chacha20-Poly1305"
+
+msgid "VLESS"
+msgstr "VLESS"
+
+msgid "SS"
+msgstr "SS"
+
+msgid "Trojan"
+msgstr "Trojan"
+
+msgid "TCP"
+msgstr "TCP"
+
+msgid "WS"
+msgstr "WS"
+
+msgid "H2"
+msgstr "H2"
+
+msgid "gRPC"
+msgstr "gRPC"
+
+msgid "TLS"
+msgstr "TLS"
+
+msgid "REALITY"
+msgstr "REALITY"
+
+msgid "xtls-rprx-vision"
+msgstr "xtls-rprx-vision"
+
+msgid "Chrome"
+msgstr "Chrome"
+
+msgid "Firefox"
+msgstr "Firefox"
+
+msgid "Safari"
+msgstr "Safari"
+
+msgid "Edge"
+msgstr "Edge"
+
+msgid "Android"
+msgstr "Android"
+
+msgid "iOS"
+msgstr "iOS"
+
+msgid "http"
+msgstr "http"

@@ -21,10 +21,10 @@ return view.extend({
 		o.placeholder = 'My Server';
 
 		o = s.option(form.ListValue, 'protocol', _('Protocol'));
-		o.value('vless', 'VLESS');
-		o.value('vmess', 'VMess');
-		o.value('shadowsocks', 'SS');
-		o.value('trojan', 'Trojan');
+		o.value('vless', _('VLESS'));
+		o.value('vmess', _('VMess'));
+		o.value('shadowsocks', _('SS'));
+		o.value('trojan', _('Trojan'));
 		o.default = 'vless';
 
 		o = s.option(form.Value, 'address', _('Address'));
@@ -35,16 +35,16 @@ return view.extend({
 		o.default = '443';
 
 		o = s.option(form.ListValue, 'transport', _('Transport'));
-		o.value('tcp', 'TCP');
-		o.value('ws', 'WS');
-		o.value('h2', 'H2');
-		o.value('grpc', 'gRPC');
+		o.value('tcp', _('TCP'));
+		o.value('ws', _('WS'));
+		o.value('h2', _('H2'));
+		o.value('grpc', _('gRPC'));
 		o.default = 'tcp';
 
 		o = s.option(form.ListValue, 'security', _('Security'));
 		o.value('none', _('none'));
-		o.value('tls', 'TLS');
-		o.value('reality', 'REALITY');
+		o.value('tls', _('TLS'));
+		o.value('reality', _('REALITY'));
 		o.default = 'none';
 
 		// --- Modal Only Fields (Advanced Settings) ---
@@ -57,7 +57,7 @@ return view.extend({
 		o = s.option(form.ListValue, 'flow', _('Flow'));
 		o.depends('protocol', 'vless');
 		o.value('', _('none'));
-		o.value('xtls-rprx-vision', 'xtls-rprx-vision');
+		o.value('xtls-rprx-vision', _('xtls-rprx-vision'));
 		o.modalonly = true;
 
 		// Security Detail
@@ -80,12 +80,12 @@ return view.extend({
 		// REALITY specific
 		o = s.option(form.ListValue, 'fingerprint', _('Fingerprint'));
 		o.depends('security', 'reality');
-		o.value('chrome', 'Chrome');
-		o.value('firefox', 'Firefox');
-		o.value('safari', 'Safari');
-		o.value('edge', 'Edge');
-		o.value('android', 'Android');
-		o.value('ios', 'iOS');
+		o.value('chrome', _('Chrome'));
+		o.value('firefox', _('Firefox'));
+		o.value('safari', _('Safari'));
+		o.value('edge', _('Edge'));
+		o.value('android', _('Android'));
+		o.value('ios', _('iOS'));
 		o.default = 'chrome';
 		o.modalonly = true;
 
@@ -106,7 +106,7 @@ return view.extend({
 		o = s.option(form.ListValue, 'tcp_guise', _('TCP Guise (Type)'));
 		o.depends('transport', 'tcp');
 		o.value('none', _('none'));
-		o.value('http', 'http');
+		o.value('http', _('http'));
 		o.modalonly = true;
 
 		o = s.option(form.DynamicList, 'http_host', _('HTTP Host'));

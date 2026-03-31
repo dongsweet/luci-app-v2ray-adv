@@ -1,0 +1,287 @@
+# This is a POT file for luci-app-v2ray-adv translations.
+# Generated from the JS view files.
+# Translators: copy this to po/<lang>/luci-app-v2ray-adv.po and fill in msgstr values.
+
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "V2Ray Advanced"
+msgstr ""
+
+msgid "A LuCI interface for advanced V2Ray management."
+msgstr ""
+
+msgid "Global Settings"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Log Level"
+msgstr ""
+
+msgid "Debug"
+msgstr ""
+
+msgid "Info"
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Access Log"
+msgstr ""
+
+msgid "Error Log"
+msgstr ""
+
+msgid "V2Ray Path"
+msgstr ""
+
+msgid "The absolute path to the V2Ray binary."
+msgstr ""
+
+msgid "Inbound Management"
+msgstr ""
+
+msgid "Configure V2Ray inbound services for local and external access."
+msgstr ""
+
+msgid "Inbound Services"
+msgstr ""
+
+msgid "Alias"
+msgstr ""
+
+msgid "Descriptive name for this inbound."
+msgstr ""
+
+msgid "Protocol"
+msgstr ""
+
+msgid "Listen Port"
+msgstr ""
+
+msgid "Listen Address"
+msgstr ""
+
+msgid "UUID/Password"
+msgstr ""
+
+msgid "VMess Security"
+msgstr ""
+
+msgid "Transparent Proxy"
+msgstr ""
+
+msgid "Configure transparent proxy firewall rules and IP bypass lists. The selected Dokodemo-door inbound determines which port iptables redirects traffic to."
+msgstr ""
+
+msgid "Proxy Settings"
+msgstr ""
+
+msgid "No Dokodemo-door Inbound Found!"
+msgstr ""
+
+msgid "You need to create a Dokodemo-door inbound in "
+msgstr ""
+
+msgid "Inbound Management"
+msgstr ""
+
+msgid " before transparent proxy can work."
+msgstr ""
+
+msgid "Proxy Inbound"
+msgstr ""
+
+msgid "Select which Dokodemo-door inbound to use for transparent proxy firewall rules."
+msgstr ""
+
+msgid "-- Disabled (no transparent proxy) --"
+msgstr ""
+
+msgid "Selected Inbound Details"
+msgstr ""
+
+msgid "No inbound selected. Transparent proxy firewall rules will not be created."
+msgstr ""
+
+msgid "Selected inbound \"%s\" not found!"
+msgstr ""
+
+msgid "Port: "
+msgstr ""
+
+msgid "TProxy: "
+msgstr ""
+
+msgid "Enabled: "
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "⚠ This inbound is currently disabled. Firewall rules will not be created."
+msgstr ""
+
+msgid "Bypass China"
+msgstr ""
+
+msgid "Bypass China IPs and domains automatically. Uses geoip:cn ipset and geosite:cn routing rules."
+msgstr ""
+
+msgid "Proxy Ports"
+msgstr ""
+
+msgid "Only forward traffic destined for these ports to the proxy. Example: <code>22-10000</code> or <code>80,443</code>. Leave empty to forward all ports."
+msgstr ""
+
+msgid "Direct Access IPs"
+msgstr ""
+
+msgid "IP addresses or CIDRs that should bypass the proxy and connect directly. These are added to the \"pass\" ipset."
+msgstr ""
+
+msgid "Servers"
+msgstr ""
+
+msgid "Routing Rules"
+msgstr ""
+
+msgid "Define rules to route traffic to specific servers. Rules are evaluated in order; unmatched traffic goes to the Default Outbound."
+msgstr ""
+
+msgid "Default Outbound"
+msgstr ""
+
+msgid "Default Outbound Server"
+msgstr ""
+
+msgid "All traffic not matching any rule below will be sent to this server."
+msgstr ""
+
+msgid "Direct (Bypass)"
+msgstr ""
+
+msgid "Rules"
+msgstr ""
+
+msgid "Domain List"
+msgstr ""
+
+msgid "IP List"
+msgstr ""
+
+msgid "Target Server"
+msgstr ""
+
+msgid "Block"
+msgstr ""
+
+msgid "Data Management"
+msgstr ""
+
+msgid "Config File"
+msgstr ""
+
+msgid "Log"
+msgstr ""
+
+msgid "V2Ray Logs"
+msgstr ""
+
+msgid "View the recent execution logs for the V2Ray service. Only the last 100 lines are shown for performance."
+msgstr ""
+
+msgid "No error logs found."
+msgstr ""
+
+msgid "No access logs found."
+msgstr ""
+
+msgid "Dokodemo-door (Transparent Proxy)"
+msgstr ""
+
+msgid "VMess (Service)"
+msgstr ""
+
+msgid "Shadowsocks"
+msgstr ""
+
+msgid "SOCKS"
+msgstr ""
+
+msgid "HTTP"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "AES-128-GCM"
+msgstr ""
+
+msgid "Chacha20-Poly1305"
+msgstr ""
+
+msgid "VLESS"
+msgstr ""
+
+msgid "SS"
+msgstr ""
+
+msgid "Trojan"
+msgstr ""
+
+msgid "TCP"
+msgstr ""
+
+msgid "WS"
+msgstr ""
+
+msgid "H2"
+msgstr ""
+
+msgid "gRPC"
+msgstr ""
+
+msgid "TLS"
+msgstr ""
+
+msgid "REALITY"
+msgstr ""
+
+msgid "xtls-rprx-vision"
+msgstr ""
+
+msgid "Chrome"
+msgstr ""
+
+msgid "Firefox"
+msgstr ""
+
+msgid "Safari"
+msgstr ""
+
+msgid "Edge"
+msgstr ""
+
+msgid "Android"
+msgstr ""
+
+msgid "iOS"
+msgstr ""
+
+msgid "http"
+msgstr ""
