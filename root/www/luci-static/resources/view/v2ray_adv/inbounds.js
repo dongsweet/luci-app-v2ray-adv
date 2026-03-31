@@ -19,11 +19,11 @@ return view.extend({
 		o.rmempty = false;
 
 		o = s.option(form.ListValue, 'protocol', _('Protocol'));
-		o.value('dokodemo-door', 'Dokodemo-door (Transparent Proxy)');
-		o.value('vmess', 'VMess (Service)');
-		o.value('shadowsocks', 'Shadowsocks');
-		o.value('socks', 'SOCKS');
-		o.value('http', 'HTTP');
+		o.value('dokodemo-door', _('Dokodemo-door (Transparent Proxy)'));
+		o.value('vmess', _('VMess (Service)'));
+		o.value('shadowsocks', _('Shadowsocks'));
+		o.value('socks', _('SOCKS'));
+		o.value('http', _('HTTP'));
 		o.default = 'dokodemo-door';
 
 		o = s.option(form.Value, 'port', _('Listen Port'));
@@ -43,10 +43,10 @@ return view.extend({
 
 		o = s.option(form.ListValue, 'vmess_security', _('VMess Security'));
 		o.depends('protocol', 'vmess');
-		o.value('auto', 'Auto');
-		o.value('aes-128-gcm', 'AES-128-GCM');
-		o.value('chacha20-poly1305', 'Chacha20-Poly1305');
-		o.value('none', 'None');
+		o.value('auto', _('Auto'));
+		o.value('aes-128-gcm', _('AES-128-GCM'));
+		o.value('chacha20-poly1305', _('Chacha20-Poly1305'));
+		o.value('none', _('None'));
 		o.default = 'auto';
 
 		// Dokodemo-door specific options
